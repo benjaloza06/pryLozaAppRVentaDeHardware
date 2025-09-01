@@ -82,7 +82,7 @@
             // btnRegistrar
             // 
             btnRegistrar.Font = new Font("Calisto MT", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnRegistrar.Location = new Point(309, 316);
+            btnRegistrar.Location = new Point(309, 328);
             btnRegistrar.Name = "btnRegistrar";
             btnRegistrar.Size = new Size(96, 33);
             btnRegistrar.TabIndex = 4;
@@ -135,7 +135,7 @@
             Controls.Add(label2);
             Controls.Add(label1);
             Name = "frmVentas";
-            Text = "Form1";
+            Text = "Inicio Reg Ventas";
             ResumeLayout(false);
             PerformLayout();
         }
